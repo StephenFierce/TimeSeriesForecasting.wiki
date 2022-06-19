@@ -4,6 +4,7 @@ This wiki page provides instructions for the creation of an asset and attribute.
 
 1. Go to the `Assets` page within the Open Remote manager
 2. Add a `Thing Asset` (naming not important)
+3. Select the asset and save the `Asset ID` located in the address bar (e.g. http://localhost:9000/manager/#/assets/false/ `3xuDsmzeNPGi9X9d1mM8Zu`)
 
 # Creating an Attribute
 
