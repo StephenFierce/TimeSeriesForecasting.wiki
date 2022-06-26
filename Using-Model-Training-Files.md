@@ -11,6 +11,7 @@ The data is resampled so that timestamps have a regular interval between them. T
  
 
 ## Explanation of files
+> The model training files are located in the `model_training` directory.
 Future_forecastV0.1: First try at truly predicting into the future. It technically works, but the abysmal accuracy makes this pretty much useless.
 
 solar_model_arima: A script with the ARIMA model to forecast solar panel data.
